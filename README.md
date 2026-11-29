@@ -56,7 +56,7 @@
 ![SQL](https://img.shields.io/badge/SQL-111?style=for-the-badge&logo=postgresql&logoColor=FFFFFF)
 <!--![PHP](https://img.shields.io/badge/PHP-111?style=for-the-badge&logo=php&logoColor=FFFFFF)-->
 <!--![Java](https://img.shields.io/badge/Java-111?style=for-the-badge&logo=java&logoColor=FFFFFF)-->
-<!--![HTML5](https://img.shields.io/badge/HTML5-111?style=for-the-badge&logo=html5&logoColor=FFFFFF)-->
+![C](https://img.shields.io/badge/C-111?style=for-the-badge&logo=c&logoColor=FFFFFF)
 ![Bash](https://img.shields.io/badge/Bash-111?style=for-the-badge&logo=css3&logoColor=FFFFFF)
 ![GitHub](https://img.shields.io/badge/GitHub-111?style=for-the-badge&logo=github&logoColor=FFFFFF)
 ![Docker](https://img.shields.io/badge/Docker-111?style=for-the-badge&logo=Docker&logoColor=FFFFFF)
