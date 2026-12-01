@@ -54,7 +54,7 @@
 
 ![Linux](https://img.shields.io/badge/Linux-111?style=for-the-badge&logo=linux&logoColor=FFFFFF)
 ![Python](https://img.shields.io/badge/Python-111?style=for-the-badge&logo=python&logoColor=FFFFFF)
-![SQL](https://img.shields.io/badge/SQL-111?style=for-the-badge&logo=postgresql&logoColor=FFFFFF)
+![Lua](https://img.shields.io/badge/Lua-111?style=for-the-badge&logo=Lua&logoColor=FFFFFF)
 ![Bash](https://img.shields.io/badge/Bash-111?style=for-the-badge&logo=gnubash&logoColor=FFFFFF)
 ![GitHub](https://img.shields.io/badge/GitHub-111?style=for-the-badge&logo=github&logoColor=FFFFFF)
 ![Docker](https://img.shields.io/badge/Docker-111?style=for-the-badge&logo=Docker&logoColor=FFFFFF)
